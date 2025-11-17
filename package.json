@@ -1,0 +1,31 @@
+{
+  "name": "scribe-ai-assistant",
+  "version": "0.1.0",
+  "description": "AI-powered CLI tool for generating commit messages and PR descriptions",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "bin": {
+    "scribe": "./index.js"
+  },
+  "keywords": [
+    "cli",
+    "git",
+    "commit",
+    "pr",
+    "ai",
+    "developer-tools",
+    "productivity"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "clipboardy": "^5.0.0",
+    "dotenv": "^17.2.3",
+    "openai": "^6.9.0",
+    "simple-git": "^3.30.0",
+    "yargs": "^17.7.2"
+  }
+}
